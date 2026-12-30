@@ -108,6 +108,7 @@ export const portfolioData: PortfolioContent = {
     { label: "Services", href: "#services" },
     { label: "Works", href: "#works" },
     { label: "About", href: "#about" },
+    { label: "Systems", href: "#systems" },
     { label: "Contact", href: "#contact" }
   ],
 

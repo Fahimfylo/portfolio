@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useContent } from '../ContentProvider';
 import { ArrowUp, ArrowUpRight, Github, Linkedin, Instagram, Clock } from 'lucide-react';
 import { useSmoothScroll } from './SmoothScroll';
+import { FooterCoderStage } from './FooterCoderStage';
 
 export const Footer: React.FC = () => {
   const { scrollTo } = useSmoothScroll();
@@ -115,6 +116,8 @@ export const Footer: React.FC = () => {
           </div>
 
         </div>
+
+        <FooterCoderStage />
 
         {/* Bottom Bar: Live Time + Circular Scroll-to-Top Button */}
         <div className="pt-12 border-t border-[#111111]/15 flex flex-col sm:flex-row items-center justify-between gap-6">

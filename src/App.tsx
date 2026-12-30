@@ -12,6 +12,7 @@ const TechnologyUniverse = lazy(() =>
     default: m.TechnologyUniverse,
   })),
 );
+import SystemsSection from './components/SystemsSection';
 import { Footer } from './components/Footer';
 import { Preloader } from './components/Preloader';
 import { SmoothScrollProvider } from './components/SmoothScroll';
@@ -44,6 +45,7 @@ function PortfolioSite() {
             <Nav />
             <main>
               <Hero />
+              <SystemsSection />
               <ServicesSection />
               <WorksSection />
               <AboutSkillsSection />
