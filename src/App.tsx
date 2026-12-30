@@ -14,6 +14,7 @@ const TechnologyUniverse = lazy(() =>
 );
 import SystemsSection from './components/SystemsSection';
 import { Footer } from './components/Footer';
+import { FooterSystemStage } from './components/FooterSystemStage';
 import { Preloader } from './components/Preloader';
 import { SmoothScrollProvider } from './components/SmoothScroll';
 import { CustomCursor } from './components/CustomCursor';
@@ -54,6 +55,11 @@ function PortfolioSite() {
               </Suspense>
               <ContactSection />
             </main>
+            <section className="relative w-full border-t border-[#111111]/10 bg-[#F0EEE8] px-6 pt-20 pb-16 text-[#111111] md:px-12">
+              <div className="mx-auto max-w-7xl">
+                <FooterSystemStage />
+              </div>
+            </section>
             <Footer />
           </div>
         </div>

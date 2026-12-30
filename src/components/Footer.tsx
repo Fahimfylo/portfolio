@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { useContent } from '../ContentProvider';
 import { ArrowUp, ArrowUpRight, Github, Linkedin, Instagram, Clock } from 'lucide-react';
 import { useSmoothScroll } from './SmoothScroll';
-import { FooterCoderStage } from './FooterCoderStage';
 
 export const Footer: React.FC = () => {
   const { scrollTo } = useSmoothScroll();
@@ -55,7 +54,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="relative bg-[#F0EEE8] text-[#111111] pt-20 pb-12 px-6 md:px-12 border-t border-[#111111]/10">
+    <footer className="relative bg-[#F0EEE8] text-[#111111] pt-16 pb-12 px-6 md:px-12 border-t border-[#111111]/10">
       <div className="max-w-7xl mx-auto space-y-16">
         
         {/* Two Columns Grid */}
@@ -67,14 +66,6 @@ export const Footer: React.FC = () => {
               Menu
             </h4>
             <nav className="flex flex-col space-y-2">
-              <a
-                href="#home"
-                onClick={(e) => scrollToSection(e, '#home')}
-                className="text-sm font-mono text-[#444444] hover:text-[#111111] transition-colors py-1 flex items-center justify-between group max-w-xs"
-              >
-                <span>Home</span>
-                <span className="text-xs text-[#888888] opacity-0 group-hover:opacity-100 transition-opacity">01</span>
-              </a>
               {data.navLinks.map((link, idx) => (
                 <a
                   key={link.label}
@@ -84,7 +75,7 @@ export const Footer: React.FC = () => {
                 >
                   <span>{link.label}</span>
                   <span className="text-xs text-[#888888] opacity-0 group-hover:opacity-100 transition-opacity">
-                    0{idx + 2}
+                    0{idx + 1}
                   </span>
                 </a>
               ))}
@@ -116,8 +107,6 @@ export const Footer: React.FC = () => {
           </div>
 
         </div>
-
-        <FooterCoderStage />
 
         {/* Bottom Bar: Live Time + Circular Scroll-to-Top Button */}
         <div className="pt-12 border-t border-[#111111]/15 flex flex-col sm:flex-row items-center justify-between gap-6">
